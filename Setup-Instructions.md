@@ -36,7 +36,7 @@ In the catkin_package macro, add the dependency:
      INCLUDE_DIRS include
       LIBRARIES bar
       CATKIN_DEPENDS rviz
-      DEPENDS **ros_ovr_sdk**
+      DEPENDS ros_ovr_sdk # Dependency for Oculus SDK
     )
 
 
