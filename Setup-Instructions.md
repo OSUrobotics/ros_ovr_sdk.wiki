@@ -26,7 +26,7 @@ Add the following line to your package.xml:
 
 (optional) In the package's CMakeLists.txt file, add a clause for generating a message when building the SDK:
 
-   if(NOT ros_ovr_sdk_FOUND)
+    if(NOT ros_ovr_sdk_FOUND)
         message("ros_ovr_sdk Library cannot be found.")
     endif(NOT ros_ovr_sdk_FOUND)
 
@@ -46,7 +46,7 @@ Make sure you include the directory:
       ${catkin_INCLUDE_DIRS}
                 ...
                 ...
-      ${ros_ovr_sdk_INCLUDE_DIRS}
+      ${ros_ovr_sdk_INCLUDE_DIRS} # Oculus SDK Headers
     )
 
 And make sure your project links to the appropriate libraries:
@@ -55,7 +55,7 @@ And make sure your project links to the appropriate libraries:
       ${catkin_LIBRARIES}
                 ...
                 ...
-      ${ros_ovr_sdk_LIBRARIES}
+      ${ros_ovr_sdk_LIBRARIES} # Oculus SDK Libraries
     )
 
 
