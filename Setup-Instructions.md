@@ -58,4 +58,7 @@ And make sure your project links to the appropriate libraries:
       ${ros_ovr_sdk_LIBRARIES} # Oculus SDK Libraries
     )
 
+In the source file you wish to use, include OVR_CAPI.h
+
+    #include <OVR_CAPI.h>
 
