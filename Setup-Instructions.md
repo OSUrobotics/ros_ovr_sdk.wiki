@@ -21,8 +21,8 @@ This builds the SDK files into your workspace's devel folder, allowing it to be 
 
 Add the following line to your package.xml:
 
-  <build_depend>ros_ovr_sdk</build_depend>
-  <run_depend>ros_ovr_sdk</run_depend>
+    <build_depend>ros_ovr_sdk</build_depend>
+    <run_depend>ros_ovr_sdk</run_depend>
 
 (optional) In the package's CMakeLists.txt file, add a clause for generating a message when building the SDK:
 
