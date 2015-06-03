@@ -1,4 +1,6 @@
-### Buildinng
+# Setup Instructions for ros_ovr_sdk
+
+### Building
 Move to the src directory of your Catkin workspace.
 
     cd ~/my_catkin_ws/src
@@ -15,7 +17,7 @@ Note that since Catkin is calling a Makefile as a seperate process, it may appea
 
 This builds the SDK files into your workspace's devel folder, allowing it to be called by rosrun if you have run source devel/setup.bash
 
-###Using the SDK with another Catkin package
+###Using ros_ovr_sdk with another Catkin package
 
 Add the following line to your package.xml:
 
