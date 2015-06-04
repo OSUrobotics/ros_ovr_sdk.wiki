@@ -22,3 +22,9 @@ This only supports the languages that the Oculus SDK 0.5.0.1 supports. It has no
 ### How do I start using this?
 ***
 Check out the setup instructions here: <https://github.com/OSUrobotics/ros_ovr_sdk/wiki/Setup-Instructions>.
+
+### Are there any existing examples packages that use this?
+***
+
+Yes, in fact: 
+* [A modified version of Oculus Rviz Plugins](https://github.com/OSUrobotics/oculus_rviz_plugins) uses it.
