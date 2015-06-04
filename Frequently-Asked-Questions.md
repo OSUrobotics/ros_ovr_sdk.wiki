@@ -18,3 +18,6 @@ This capability hasn't been tested yet. Currently, the SDK files compile into th
 ***
 
 This only supports the languages that the Oculus SDK 0.5.0.1 supports. It has not been tested with non-c++ applications.
+
+### How do I start using this?
+Check out the setup instructions here: <https://github.com/OSUrobotics/ros_ovr_sdk/wiki/Setup-Instructions>.
